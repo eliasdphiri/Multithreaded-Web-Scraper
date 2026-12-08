@@ -1,5 +1,7 @@
 # Multithreaded-Web-Scraper
 
+[![tests](https://github.com/eliasdphiri/Multithreaded-Web-Scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/eliasdphiri/Multithreaded-Web-Scraper/actions/workflows/tests.yml)
+
 This repository contains a C++ multithread web scraper version 3 (mwsv3) designed to extract job listings from websites. It utilizes multithreading for efficient scraping and stores the extracted data in a SQLite database.
 
 The whole program is one source file, `mwsv3.cpp`.

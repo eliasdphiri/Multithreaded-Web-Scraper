@@ -1,0 +1,30 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install libraries
+        run: sudo apt-get update && sudo apt-get install -y libcurl4-openssl-dev libxml2-dev libsqlite3-dev
+      - name: Build, then run the unit and end-to-end tests
+        run: make test
+
+  thread-sanitizer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install libraries
+        run: sudo apt-get update && sudo apt-get install -y libcurl4-openssl-dev libxml2-dev libsqlite3-dev
+      - name: Run the same tests under ThreadSanitizer
+        # ThreadSanitizer needs address space layout randomisation switched off
+        # on recent kernels, which is what setarch -R does for this command.
+        run: setarch "$(uname -m)" -R make test CXXFLAGS="-O1 -g -fsanitize=thread"
