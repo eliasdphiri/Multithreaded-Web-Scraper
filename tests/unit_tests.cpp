@@ -166,7 +166,7 @@ static void test_parse_html() {
         "<a href=\"/next.html\">next</a> <a href=\"mailto:someone@example.com\">mail</a> <a>no href</a>"
         "<div class=\"job-listing\">"
         "  <h2 class=\"job-title\">  First\n   Job </h2>"
-        "  <span class=\"job-location\">Lusaka</span><span class=\"job-salary\">K 10,000</span>"
+        "  <span class=\"job-location\">Johannesburg</span><span class=\"job-salary\">R 10,000</span>"
         "  <span class=\"date-posted\">01/02/2024</span><span class=\"due-date\">March 1, 2024</span>"
         "  <a class=\"email-address\" href=\"mailto:first.job+apply@example.co.zm?subject=Hi\">Email us</a>"
         "  <a class=\"application-link\" href=\"apply/1\">Apply now</a>"
@@ -191,8 +191,8 @@ static void test_parse_html() {
     CHECK_EQ(jobs.size(), static_cast<size_t>(2));
     if (jobs.size() == 2) {
         CHECK_EQ(jobs[0].title, std::string("First Job"));
-        CHECK_EQ(jobs[0].location, std::string("Lusaka"));
-        CHECK_EQ(jobs[0].salary, std::string("K 10,000"));
+        CHECK_EQ(jobs[0].location, std::string("Johannesburg"));
+        CHECK_EQ(jobs[0].salary, std::string("R 10,000"));
         CHECK_EQ(jobs[0].datePosted, std::string("2024-02-01"));
         CHECK_EQ(jobs[0].dueDate, std::string("2024-03-01"));
         CHECK_EQ(jobs[0].emailAddress, std::string("first.job+apply@example.co.zm"));

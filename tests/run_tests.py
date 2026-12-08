@@ -249,15 +249,15 @@ def test_full_crawl(scraper, workdir):
     # Every job row carries its own fields.
     invalid = "https://apply.example.invalid/"
     expected_jobs = [
-        ("/jobs/engineering.html", "Senior C++ Engineer", "Lusaka, Zambia", "ZMW 45,000 per month", "2024-03-05",
+        ("/jobs/engineering.html", "Senior C++ Engineer", "Cape Town, South Africa", "ZAR 45,000 per month", "2024-03-05",
          "2024-04-01", "first.last+jobs@mail.example.co.uk", invalid + "eng-1"),
         ("/jobs/engineering.html", "Site Reliability Engineer", "Remote (EMEA)", "€70,000 to €85,000",
          "2024-03-12", "2024-04-12", "sre-hiring@example.com", base + "/apply/eng-2.html"),
-        ("/jobs/engineering.html", "Embedded Firmware Developer", "Kitwe", None, "2024-06-15", "Open until filled",
+        ("/jobs/engineering.html", "Embedded Firmware Developer", "Durban", None, "2024-06-15", "Open until filled",
          None, invalid + "eng-3?ref=board#form"),
-        ("/jobs/sales.html", "Account Executive", "Ndola", "Commission based", "2024-02-09", "2024-03-01",
+        ("/jobs/sales.html", "Account Executive", "Pretoria", "Commission based", "2024-02-09", "2024-03-01",
          "sales.jobs@example.org", invalid + "sales-1"),
-        ("/jobs/sales.html", "Sales Operations Analyst", "Livingstone", "ZMW 18,000", "2024-02-09", "2024-02-28",
+        ("/jobs/sales.html", "Sales Operations Analyst", "Stellenbosch", "ZAR 18,000", "2024-02-09", "2024-02-28",
          None, None),
         ("/jobs/remote.html", "Technical Writer", "Remote", "USD 4,000", "2024-01-20", "3 weeks from posting",
          "docs_team@sub.example.io", invalid + "writer"),
@@ -265,7 +265,7 @@ def test_full_crawl(scraper, workdir):
          "data-eng@example.com", invalid + "data"),
         ("/jobs/latin2", "Łódź Office Lead", "Łódź", None, None, None, None, None),
         ("/jobs/flaky", "Flaky Server Role", None, None, None, None, None, None),
-        ("/archive/", "Office Manager", "Lusaka", None, "2023-12-31", None, None, None),
+        ("/archive/", "Office Manager", "Johannesburg", None, "2023-12-31", None, None, None),
         ("/chain/1.html", "Chain Job 1", "Level 1", None, None, None, None, None),
         ("/chain/2.html", "Chain Job 2", "Level 2", None, None, None, None, None),
         ("/chain/3.html", "Chain Job 3", "Level 3", None, None, None, None, None),

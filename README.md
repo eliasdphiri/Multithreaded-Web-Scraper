@@ -100,8 +100,8 @@ The scraper looks for this structure, with these class names:
 ```html
 <div class="job-listing">
   <h2 class="job-title">Senior C++ Engineer</h2>
-  <span class="job-location">Lusaka, Zambia</span>
-  <span class="job-salary">ZMW 45,000 per month</span>
+  <span class="job-location">Cape Town, South Africa</span>
+  <span class="job-salary">ZAR 45,000 per month</span>
   <span class="date-posted">05/03/2024</span>
   <span class="due-date">2024-04-01</span>
   <a class="email-address" href="mailto:jobs@example.com">Email us</a>
