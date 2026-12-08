@@ -1,0 +1,11 @@
+# robots.txt for the test site.
+# The crawler under test has no group of its own, so the "*" group applies.
+
+User-agent: badbot
+Disallow: /
+
+User-agent: *
+Disallow: /private/
+Allow: /private/open.html
+Disallow: /*.tmp$
+Disallow:

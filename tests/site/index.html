@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Example Jobs Board</title>
+</head>
+<body>
+  <h1 id="top">Example Jobs Board</h1>
+  <p>Fictitious pages used to test the scraper. Nothing here is a real vacancy.</p>
+
+  <h2>Departments</h2>
+  <ul>
+    <li><a href="jobs/engineering.html">Engineering</a></li>
+    <li><a href="/jobs/sales.html">Sales</a></li>
+    <li><a href="./jobs/../jobs/remote.html">Remote roles (link with dot segments)</a></li>
+    <li><a href="/archive">Archive (the server redirects this to /archive/)</a></li>
+    <li><a href="chain/1.html">A chain of pages deeper than the depth limit</a></li>
+    <li><a href="jobs/latin2">A page whose encoding is only named in the HTTP header (test server route)</a></li>
+  </ul>
+
+  <h2>Duplicates of links above</h2>
+  <ul>
+    <li><a href="jobs/engineering.html#openings">Engineering, with a fragment</a></li>
+    <li><a href="HTTP://127.0.0.1:__PORT__/jobs/sales.html">Sales, absolute and upper case scheme</a></li>
+    <li><a href="#top">Back to top</a></li>
+    <li><a href="">Empty link</a></li>
+    <li><a href="   ">Blank link</a></li>
+  </ul>
+
+  <h2>Links that must not be fetched</h2>
+  <ul>
+    <li><a href="private/secret.html">Disallowed by robots.txt</a></li>
+    <li><a href="drafts/notes.tmp">Disallowed by a wildcard rule in robots.txt</a></li>
+    <li><a href="http://localhost:__PORT__/foreign.html">Another host (same server, different name)</a></li>
+    <li><a href="http://jobs.example.invalid/elsewhere.html">Another host (does not resolve)</a></li>
+    <li><a href="mailto:careers@example.com">Email link</a></li>
+    <li><a href="javascript:void(0)">Script link</a></li>
+    <li><a href="tel:+260211000000">Phone link</a></li>
+    <li><a href="go/offsite">Redirect to the other host: fetched, target not followed (test server route)</a></li>
+    <li><a href="go/secret">Redirect to a disallowed page: fetched, target not followed (test server route)</a></li>
+  </ul>
+
+  <h2>Other links</h2>
+  <ul>
+    <li><a href="private/open.html">Allowed again by a longer Allow rule</a></li>
+    <li><a href="files/brochure.txt">A plain text file</a></li>
+    <li><a href="missing.html">A page that does not exist</a></li>
+    <li><a href="jobs/flaky">A page that fails twice before it answers (test server route)</a></li>
+    <li><a href="go/down">A page that always answers 503 (test server route)</a></li>
+    <li><a href="files/huge.html">A response over the size limit (test server route)</a></li>
+    <li><a href="files/empty.html">An empty response (test server route)</a></li>
+  </ul>
+</body>
+</html>

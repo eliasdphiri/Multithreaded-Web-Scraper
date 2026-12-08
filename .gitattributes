@@ -1,0 +1,6 @@
+# These files need Unix line endings, also in a Windows checkout: make and the
+# test script are run from WSL or Linux, and git reads the other two itself.
+Makefile       text eol=lf
+*.py           text eol=lf
+.gitattributes text eol=lf
+.gitignore     text eol=lf

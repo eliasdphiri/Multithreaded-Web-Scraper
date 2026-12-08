@@ -1,0 +1,12 @@
+# Build products
+/web_scraper
+/tests/unit_tests
+*.o
+
+# Output of a crawl
+*.db
+*.db-journal
+error.log
+
+# Python cache from the test script
+__pycache__/

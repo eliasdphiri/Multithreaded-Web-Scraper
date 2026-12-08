@@ -1,0 +1,1 @@
+A plain text file. It is fetched once and skipped because it is not HTML.
